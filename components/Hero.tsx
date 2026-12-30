@@ -22,7 +22,7 @@ export default function Hero() {
           <div className="flex flex-wrap gap-4 mt-10">
             <a href="#projects" className="bg-white text-black px-6 py-3 rounded-xl font-medium transition hover:scale-105">{h.cta1[lang]}</a>
             <a href="#contact" className="border border-gray-700 px-6 py-3 rounded-xl transition hover:border-gray-400 hover:text-white">{h.cta2[lang]}</a>
-            <a href="/Jonathan-Uribe-CV.pdf" download className="border border-gray-700 px-6 py-3 rounded-xl transition hover:border-gray-500 text-gray-400 hover:text-white">{h.cta3[lang]}</a>
+            <a href={lang === "es" ? "/Jonathan-Uribe-CV-ES.pdf" : "/Jonathan-Uribe-CV-EN.pdf"} download className="border border-gray-700 px-6 py-3 rounded-xl transition hover:border-gray-500 text-gray-400 hover:text-white">{h.cta3[lang]}</a>
           </div>
         </div>
         <div className="flex justify-center"><ProfileImage /></div>

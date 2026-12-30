@@ -18,7 +18,7 @@ export default function Experience() {
                   <h3 className="text-2xl font-semibold">{exp.company}</h3>
                   <p className="text-blue-400 mt-1">{exp.role[lang]}</p>
                 </div>
-                <span className="text-gray-500 text-sm mt-2 md:mt-1 shrink-0">{exp.period}</span>
+                <span className="text-gray-500 text-sm mt-2 md:mt-1 shrink-0">{typeof exp.period === "string" ? exp.period : exp.period[lang]}</span>
               </div>
               <p className="text-gray-500 text-sm mb-5 italic">{exp.summary[lang]}</p>
               <ul className="space-y-2 text-gray-300 mb-6">

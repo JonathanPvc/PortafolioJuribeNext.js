@@ -31,12 +31,39 @@ const clientProjects: {
   },
 ];
 
+const betaProjects: {
+  title: { es: string; en: string };
+  desc:  { es: string; en: string };
+  stack: string[];
+  type: "beta";
+  github: string | null;
+  demo: string | null;
+}[] = [
+  {
+    title: { es: "LINAJE — E-commerce de bolsos", en: "LINAJE — Handbag E-commerce" },
+    desc:  { es: "E-commerce de venta de bolsos. Frontend en desarrollo; se completará con backend, carrito y pasarela de pago.", en: "Handbag e-commerce storefront. Frontend in progress; backend, cart and payment checkout coming next." },
+    stack: ["Next.js", "TypeScript", "Tailwind CSS"],
+    type: "beta",
+    github: null,
+    demo: "https://frontend-linaje.vercel.app/",
+  },
+  {
+    title: { es: "MVP Citas Barbería", en: "Barbershop Booking MVP" },
+    desc:  { es: "Plataforma multitenant para reservas de barbería (EE. UU. y Colombia). MVP en beta; se añadirán pagos y gestión de disponibilidad.", en: "Multitenant barbershop booking platform (USA and Colombia). Beta MVP; payments and availability management coming next." },
+    stack: ["Next.js", "TypeScript", "Multitenant"],
+    type: "beta",
+    github: null,
+    demo: "https://mvp-barber-beta.vercel.app/es/demo",
+  },
+];
+
 export default function Projects() {
   const { lang } = useLanguage();
   const p = t.projects;
 
   const allProjects = [
     ...clientProjects,
+    ...betaProjects,
     ...p.items.map((item) => ({ ...item, github: null as string | null, demo: null as string | null })),
   ];
 
@@ -55,11 +82,16 @@ export default function Projects() {
         </div>
         <div className="grid md:grid-cols-2 gap-6">
           {allProjects.map((project, i) => {
-            const badge = project.type === "client" ? p.badgeC[lang] : p.badgeP[lang];
+            const badge = project.type === "client" ? p.badgeC[lang] : project.type === "beta" ? p.badgeB[lang] : p.badgeP[lang];
+            const badgeClass = project.type === "client"
+              ? "text-emerald-400 border-emerald-400/30 bg-emerald-400/5"
+              : project.type === "beta"
+                ? "text-amber-400 border-amber-400/30 bg-amber-400/5"
+                : "text-blue-400 border-blue-400/30 bg-blue-400/5";
             return (
               <div key={i} className="border border-gray-800 rounded-2xl p-6 transition-all duration-300 hover:-translate-y-1 hover:border-gray-600 flex flex-col">
                 <div className="flex items-center justify-between mb-4">
-                  <span className={`text-xs border px-2.5 py-1 rounded-full ${project.type === "client" ? "text-emerald-400 border-emerald-400/30 bg-emerald-400/5" : "text-blue-400 border-blue-400/30 bg-blue-400/5"}`}>
+                  <span className={`text-xs border px-2.5 py-1 rounded-full ${badgeClass}`}>
                     {badge}
                   </span>
                   {project.github && (

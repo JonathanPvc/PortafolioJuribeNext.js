@@ -54,6 +54,37 @@ export const t = {
     title: { es: "Experiencia profesional", en: "Professional Experience" },
     items: [
       {
+        company: "Freelance",
+        role:    { es: "Desarrollador Full Stack", en: "Full Stack Developer" },
+        period:  { es: "Ene 2026 – Nov 2026", en: "Jan 2026 – Nov 2026" },
+        summary: { es: "Desarrollo freelance remoto para clientes en México y Chile.", en: "Remote freelance development for clients in Mexico and Chile." },
+        achievements: {
+          es: [
+            "Desarrollé una plataforma de automatización de escritorio con Electron y Node.js para monitoreo de eventos en tiempo real y flujos de trabajo de procesamiento de transacciones.",
+            "Integré APIs REST de terceros para sincronización de datos en tiempo real, flujos de ejecución automatizados y comunicación con servicios externos.",
+            "Implementé sistemas de autenticación, gestión de sesiones, manejo de tokens y mecanismos de reconexión/reinicio de sesión automáticos.",
+            "Diseñé estrategias de anti-duplicación y validación usando reglas TTL configurables y lógica de verificación multi-clave.",
+            "Construí una arquitectura de procesos escalable para múltiples cuentas con monitoreo de saldos, pausa de procesos y controles de flujo automatizados.",
+            "Desarrollé bucles de procesamiento en tiempo real concurrentes con intervalos de sondeo configurables para operaciones en vivo y programadas.",
+            "Creé una interfaz de escritorio completa basada en Electron con filtrado avanzado, registro persistente, indicadores de estado en tiempo real y controles de proceso detallados.",
+            "Entregué sitios web comerciales con paneles de administración para una panadería y una tienda de iluminación utilizando Next.js, NestJS, PostgreSQL y Cloudinary.",
+            "Desarrollando una plataforma de programación de barberías multi-tenant (Colombia y EE. UU.) y un sitio de comercio electrónico de bolsos de cuero, ambos en fase beta.",
+          ],
+          en: [
+            "Built a desktop automation platform with Electron and Node.js for real-time event monitoring and transaction processing workflows.",
+            "Integrated third-party REST APIs for real-time data synchronization, automated execution flows and external service communication.",
+            "Implemented authentication, session management, token handling and automatic reconnection/re-login mechanisms.",
+            "Designed anti-duplication and validation strategies using configurable TTL rules and multi-key verification logic.",
+            "Built a scalable multi-account process architecture with balance monitoring, process pausing and automated workflow controls.",
+            "Developed concurrent real-time processing loops with configurable polling intervals for live and scheduled operations.",
+            "Created a full Electron desktop interface with advanced filtering, persistent logging, real-time status indicators and detailed process controls.",
+            "Delivered commercial websites with admin panels for a bakery and a lighting store using Next.js, NestJS, PostgreSQL and Cloudinary.",
+            "Building a multi-tenant barbershop scheduling platform (Colombia and USA) and a leather handbag e-commerce site, both in beta.",
+          ],
+        },
+        stack: ["Electron", "Node.js", "Next.js", "NestJS", "PostgreSQL", "Cloudinary", "TypeScript"],
+      },
+      {
         company: "TU COMPRA S.A.S",
         role:    { es: "Desarrollador de Software", en: "Software Developer" },
         period:  "Aug 2025 – Nov 2025",
@@ -137,6 +168,7 @@ export const t = {
     github: { es: "Ver GitHub", en: "View GitHub" },
     badgeP: { es: "Profesional",  en: "Professional" },
     badgeC: { es: "Cliente",      en: "Client Project" },
+    badgeB: { es: "Beta",         en: "Beta" },
     items: [
       {
         title: { es: "Plataforma de Automatización en Tiempo Real", en: "Real-Time Automation Platform" },

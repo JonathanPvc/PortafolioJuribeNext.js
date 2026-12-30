@@ -87,7 +87,7 @@ export const t = {
       {
         company: "TU COMPRA S.A.S",
         role:    { es: "Desarrollador de Software", en: "Software Developer" },
-        period:  "Aug 2025 – Nov 2025",
+        period:  { es: "Ago 2025 – Nov 2025", en: "Aug 2025 – Nov 2025" },
         summary: { es: "Desarrollo backend para una fintech enfocada en pagos electrónicos.", en: "Backend development for a fintech focused on electronic payments." },
         achievements: {
           es: [
@@ -108,7 +108,7 @@ export const t = {
       {
         company: "Play Technologies S.A.S",
         role:    { es: "Desarrollador de Software", en: "Software Developer" },
-        period:  "Oct 2022 – Jul 2025",
+        period:  { es: "Oct 2022 – Jul 2025", en: "Oct 2022 – Jul 2025" },
         summary: { es: "Desarrollo full stack de productos web y móviles para múltiples clientes.", en: "Full stack development of web and mobile products across multiple client projects." },
         achievements: {
           es: [
